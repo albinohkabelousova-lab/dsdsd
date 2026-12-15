@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Все рецепты — NovaLink</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo"><span class="logo-mark">☕</span> NovaLink</a>
+      <button class="burger" aria-label="Меню">☰</button>
+      <nav class="nav">
+        <a href="index.html">Главная</a>
+        <a href="recipes.html" class="active">Рецепты</a>
+        <a href="contacts.html">Контакты</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="section">
+    <div class="container">
+      <h2 class="section-title">Все рецепты (25)</h2>
+      <p class="section-sub">Выберите категорию или откройте любой напиток — внутри техкарта и история.</p>
+
+      <div class="filters">
+        <button class="filter-btn active" data-filter="all">Все</button>
+        <button class="filter-btn" data-filter="coffee">Кофе</button>
+        <button class="filter-btn" data-filter="tea">Чай</button>
+        <button class="filter-btn" data-filter="cocktails">Коктейли</button>
+        <button class="filter-btn" data-filter="lemonades">Лимонады</button>
+        <button class="filter-btn" data-filter="cocoa">Какао</button>
+        <button class="filter-btn" data-filter="signature">Авторские</button>
+      </div>
+
+      <div class="grid" id="recipe-grid">
+        <!-- Кофе (8) -->
+        <a href="recipe.html?id=4" class="recipe-card" data-category="coffee"><div class="recipe-img bg-coffee">☕</div><div class="recipe-body"><span class="recipe-tag">Кофе</span><h3>Эспрессо</h3><p>18 г кофе, 36 г напитка за 25–30 сек.</p><div class="recipe-meta"><span>⏱ 1 мин</span><span>Высокая</span></div></div></a>
+        <a href="recipe.html?id=1" class="recipe-card" data-category="coffee"><div class="recipe-img bg-coffee">🥛</div><div class="recipe-body"><span class="recipe-tag">Кофе</span><h3>Капучино</h3><p>Эспрессо 30 мл, молоко 120 мл, пена.</p><div class="recipe-meta"><span>⏱ 3 мин</span><span>Средняя</span></div></div></a>
+        <a href="recipe.html?id=10" class="recipe-card" data-category="coffee"><div class="recipe-img bg-coffee">☕</div><div class="recipe-body"><span class="recipe-tag">Кофе</span><h3>Латте</h3><p>Эспрессо 30 мл, молоко 150 мл, тонкая пена.</p><div class="recipe-meta"><span>⏱ 3 мин</span><span>Средняя</span></div></div></a>
+        <a href="recipe.html?id=7" class="recipe-card" data-category="coffee"><div class="recipe-img bg-coffee">🧋</div><div class="recipe-body"><span class="recipe-tag">Кофе</span><h3>Раф</h3><p>Эспрессо 30 мл, сливки 100 мл, ваниль.</p><div class="recipe-meta"><span>⏱ 4 мин</span><span>Средняя</span></div></div></a>
+        <a href="recipe.html?id=15" class="recipe-card" data-category="coffee"><div class="recipe-img bg-coffee">☕</div><div class="recipe-body"><span class="recipe-tag">Кофе</span><h3>Флэт уайт</h3><p>Двойной эспрессо, молоко 110 мл.</p><div class="recipe-meta"><span>⏱ 3 мин</span><span>Средняя</span></div></div></a>
+        <a href="recipe.html?id=16" class="recipe-card" data-category="coffee"><div class="recipe-img bg-coffee">☕</div><div class="recipe-body"><span class="recipe-tag">Кофе</span><h3>Американо</h3><p>Эспрессо 30 мл, горячая вода 120 мл.</p><div class="recipe-meta"><span>⏱ 2 мин</span><span>Низкая</span></div></div></a>
+        <a href="recipe.html?id=17" class="recipe-card" data-category="coffee"><div class="recipe-img bg-coffee">🍦</div><div class="recipe-body"><span class="recipe-tag">Кофе</span><h3>Айс-латте</h3><p>Эспрессо, холодное молоко, лёд.</p><div class="recipe-meta"><span>⏱ 3 мин</span><span>Низкая</span></div></div></a>
+        <a href="recipe.html?id=18" class="recipe-card" data-category="coffee"><div class="recipe-img bg-coffee">🍫</div><div class="recipe-body"><span class="recipe-tag">Кофе</span><h3>Мокка</h3><p>Эспрессо, шоколадный сироп, молоко.</p><div class="recipe-meta"><span>⏱ 4 мин</span><span>Средняя</span></div></div></a>
+
+        <!-- Чай (6) -->
+        <a href="recipe.html?id=5" class="recipe-card" data-category="tea"><div class="recipe-img bg-tea">🍵</div><div class="recipe-body"><span class="recipe-tag">Чай</span><h3>Зелёный чай</h3><p>Вода 80 °C, 3 г листа, 2–3 минуты.</p><div class="recipe-meta"><span>⏱ 5 мин</span><span>Низкая</span></div></div></a>
+        <a href="recipe.html?id=8" class="recipe-card" data-category="tea"><div class="recipe-img bg-tea">🫖</div><div class="recipe-body"><span class="recipe-tag">Чай</span><h3>Чай с молоком</h3><p>Чёрный чай 150 мл, молоко 50 мл.</p><div class="recipe-meta"><span>⏱ 6 мин</span><span>Низкая</span></div></div></a>
+        <a href="recipe.html?id=11" class="recipe-card" data-category="tea"><div class="recipe-img bg-tea">🌺</div><div class="recipe-body"><span class="recipe-tag">Чай</span><h3>Каркаде</h3><p>Лепестки суданской розы, кипяток 95 °C, 5 мин.</p><div class="recipe-meta"><span>⏱ 5 мин</span><span>Низкая</span></div></div></a>
+        <a href="recipe.html?id=19" class="recipe-card" data-category="tea"><div class="recipe-img bg-tea">🍋</div><div class="recipe-body"><span class="recipe-tag">Чай</span><h3>Чай с лимоном</h3><p>Чёрный чай, долька лимона, мёд.</p><div class="recipe-meta"><span>⏱ 5 мин</span><span>Низкая</span></div></div></a>
+        <a href="recipe.html?id=20" class="recipe-card" data-category="tea"><div class="recipe-img bg-tea">🌿</div><div class="recipe-body"><span class="recipe-tag">Чай</span><h3>Мятный чай</h3><p>Свежая мята, кипяток, мёд по вкусу.</p><div class="recipe-meta"><span>⏱ 5 мин</span><span>Низкая</span></div></div></a>
+        <a href="recipe.html?id=21" class="recipe-card" data-category="tea"><div class="recipe-img bg-tea">🍊</div><div class="recipe-body"><span class="recipe-tag">Чай</span><h3>Облепиховый чай</h3><p>Облепиха, апельсин, мёд, чёрный чай.</p><div class="recipe-meta"><span>⏱ 7 мин</span><span>Средняя</span></div></div></a>
+
+        <!-- Коктейли (3) -->
+        <a href="recipe.html?id=6" class="recipe-card" data-category="cocktails"><div class="recipe-img bg-cocktails">🍹</div><div class="recipe-body"><span class="recipe-tag">Коктейль</span><h3>Мохито</h3><p>Лайм, мята, сироп, содовая, лёд.</p><div class="recipe-meta"><span>⏱ 5 мин</span><span>Низкая</span></div></div></a>
+        <a href="recipe.html?id=12" class="recipe-card" data-category="cocktails"><div class="recipe-img bg-cocktails">🍓</div><div class="recipe-body"><span class="recipe-tag">Коктейль</span><h3>Клубничный смузи</h3><p>Клубника, йогурт, мёд, лёд.</p><div class="recipe-meta"><span>⏱ 5 мин</span><span>Низкая</span></div></div></a>
+        <a href="recipe.html?id=22" class="recipe-card" data-category="cocktails"><div class="recipe-img bg-cocktails">🥭</div><div class="recipe-body"><span class="recipe-tag">Коктейль</span><h3>Манговый смузи</h3><p>Манго, сок апельсина, лёд.</p><div class="recipe-meta"><span>⏱ 5 мин</span><span>Низкая</span></div></div></a>
+
+        <!-- Лимонады (4) -->
+        <a href="recipe.html?id=2" class="recipe-card" data-category="lemonades"><div class="recipe-img bg-lemonades">🍋</div><div class="recipe-body"><span class="recipe-tag">Лимонад</span><h3>Классический лимонад</h3><p>Сок лимона, сироп, вода, лёд.</p><div class="recipe-meta"><span>⏱ 5 мин</span><span>Низкая</span></div></div></a>
+        <a href="recipe.html?id=13" class="recipe-card" data-category="lemonades"><div class="recipe-img bg-lemonades">🍊</div><div class="recipe-body"><span class="recipe-tag">Лимонад</span><h3>Апельсиновый фреш</h3><p>Апельсиновый сок, содовая, лёд.</p><div class="recipe-meta"><span>⏱ 3 мин</span><span>Низкая</span></div></div></a>
+        <a href="recipe.html?id=23" class="recipe-card" data-category="lemonades"><div class="recipe-img bg-lemonades">🍓</div><div class="recipe-body"><span class="recipe-tag">Лимонад</span><h3>Клубничный лимонад</h3><p>Пюре клубники, лимон, содовая.</p><div class="recipe-meta"><span>⏱ 5 мин</span><span>Низкая</span></div></div></a>
+        <a href="recipe.html?id=24" class="recipe-card" data-category="lemonades"><div class="recipe-img bg-lemonades">🌿</div><div class="recipe-body"><span class="recipe-tag">Лимонад</span><h3>Огуречный лимонад</h3><p>Огурец, лайм, мята, содовая.</p><div class="recipe-meta"><span>⏱ 6 мин</span><span>Средняя</span></div></div></a>
+
+        <!-- Какао (3) -->
+        <a href="recipe.html?id=3" class="recipe-card" data-category="cocoa"><div class="recipe-img bg-cocoa">🍫</div><div class="recipe-body"><span class="recipe-tag">Какао</span><h3>Горячий шоколад</h3><p>Молоко 200 мл, тёмный шоколад 40 г.</p><div class="recipe-meta"><span>⏱ 7 мин</span><span>Средняя</span></div></div></a>
+        <a href="recipe.html?id=14" class="recipe-card" data-category="cocoa"><div class="recipe-img bg-cocoa">☕</div><div class="recipe-body"><span class="recipe-tag">Какао</span><h3>Какао с корицей</h3><p>Какао-порошок, молоко, сахар, корица.</p><div class="recipe-meta"><span>⏱ 6 мин</span><span>Низкая</span></div></div></a>
+        <a href="recipe.html?id=25" class="recipe-card" data-category="cocoa"><div class="recipe-img bg-cocoa">🍦</div><div class="recipe-body"><span class="recipe-tag">Какао</span><h3>Белый горячий шоколад</h3><p>Белый шоколад, молоко, ваниль.</p><div class="recipe-meta"><span>⏱ 6 мин</span><span>Средняя</span></div></div></a>
+
+        <!-- Авторские (1) -->
+        <a href="recipe.html?id=9" class="recipe-card" data-category="signature"><div class="recipe-img bg-signature">✨</div><div class="recipe-body"><span class="recipe-tag">Авторский</span><h3>Лавандовый раф</h3><p>Эспрессо, сливки, лавандовый сироп.</p><div class="recipe-meta"><span>⏱ 5 мин</span><span>Средняя</span></div></div></a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div><h4>NovaLink</h4><p>Рецепты напитков с технологией и историей.</p></div>
+        <div><h4>Разделы</h4><p><a href="recipes.html">Рецепты</a><br><a href="contacts.html">Контакты</a></p></div>
+      </div>
+      <div class="footer-bottom">© 2026 NovaLink</div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

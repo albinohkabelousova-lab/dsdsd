@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NovaLink — напитки</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo"><span class="logo-mark">☕</span> NovaLink</a>
+      <button class="burger" aria-label="Меню">☰</button>
+      <nav class="nav">
+        <a href="index.html" class="active">Главная</a>
+        <a href="recipes.html">Рецепты</a>
+        <a href="contacts.html">Контакты</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container">
+      <h1>Готовьте по рецепту — узнавайте историю</h1>
+      <p>Точные пропорции, температура и технология приготовления. А рядом — откуда напиток пришёл и почему готовится именно так.</p>
+      <a href="recipes.html" class="btn btn-primary">Выбрать напиток</a>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <h2 class="section-title">Категории напитков</h2>
+      <p class="section-sub">Выберите, что хотите приготовить сегодня.</p>
+      <div class="grid">
+        <a href="recipes.html" class="category-card"><div class="category-img bg-coffee">☕</div><div class="category-body"><h3>Кофе</h3><p>Эспрессо, капучино, латте, раф и другие.</p></div></a>
+        <a href="recipes.html" class="category-card"><div class="category-img bg-tea">🍵</div><div class="category-body"><h3>Чай</h3><p>Заваривание, температура, традиции.</p></div></a>
+        <a href="recipes.html" class="category-card"><div class="category-img bg-cocktails">🍹</div><div class="category-body"><h3>Коктейли</h3><p>Безалкогольные миксы и сочетания.</p></div></a>
+        <a href="recipes.html" class="category-card"><div class="category-img bg-lemonades">🍋</div><div class="category-body"><h3>Лимонады</h3><p>Домашние лимонады и освежающие напитки.</p></div></a>
+        <a href="recipes.html" class="category-card"><div class="category-img bg-cocoa">🍫</div><div class="category-body"><h3>Какао и шоколад</h3><p>Горячий шоколад, какао, согревающие напитки.</p></div></a>
+        <a href="recipes.html" class="category-card"><div class="category-img bg-signature">✨</div><div class="category-body"><h3>Авторские</h3><p>Необычные и сезонные сочетания.</p></div></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Новый блок: Преимущества -->
+  <section class="section" style="background:var(--surface);">
+    <div class="container">
+      <h2 class="section-title">Почему это удобно</h2>
+      <div class="grid">
+        <div class="card">
+          <div class="card-icon">🎯</div>
+          <h3>Точные пропорции</h3>
+          <p>Никаких «на глаз». В каждой техкарте указаны граммы, миллилитры и температура.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon">📜</div>
+          <h3>История рядом</h3>
+          <p>Не нужно гуглить отдельно. Открываете рецепт — и сразу читаете, откуда он взялся.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon">⚡</div>
+          <h3>Экономия времени</h3>
+          <p>Один сайт вместо десяти вкладок. Нашли, поняли, приготовили.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <h2 class="section-title">Популярные рецепты</h2>
+      <p class="section-sub">Чаще всего готовят прямо сейчас.</p>
+      <div class="grid">
+        <a href="recipe.html?id=1" class="recipe-card"><div class="recipe-img bg-coffee">🥛</div><div class="recipe-body"><span class="recipe-tag">Кофе</span><h3>Капучино</h3><p>Эспрессо 30 мл, молоко 120 мл, плотная пена. Температура 60–65 °C.</p><div class="recipe-meta"><span>⏱ 3 мин</span><span>Средняя</span></div></div></a>
+        <a href="recipe.html?id=2" class="recipe-card"><div class="recipe-img bg-lemonades">🍋</div><div class="recipe-body"><span class="recipe-tag">Лимонад</span><h3>Домашний лимонад</h3><p>Сок лимона 50 мл, сироп 30 мл, вода 150 мл, лёд.</p><div class="recipe-meta"><span>⏱ 5 мин</span><span>Низкая</span></div></div></a>
+        <a href="recipe.html?id=3" class="recipe-card"><div class="recipe-img bg-cocoa">🍫</div><div class="recipe-body"><span class="recipe-tag">Какао</span><h3>Горячий шоколад</h3><p>Молоко 200 мл, тёмный шоколад 40 г, щепотка соли.</p><div class="recipe-meta"><span>⏱ 7 мин</span><span>Средняя</span></div></div></a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div><h4>NovaLink</h4><p>Рецепты напитков с технологией и историей.</p></div>
+        <div><h4>Разделы</h4><p><a href="recipes.html">Рецепты</a><br><a href="contacts.html">Контакты</a></p></div>
+      </div>
+      <div class="footer-bottom">© 2026 NovaLink</div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

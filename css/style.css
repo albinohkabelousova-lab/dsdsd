@@ -1,0 +1,163 @@
+:root {
+  --bg: #faf6f0;
+  --surface: #ffffff;
+  --primary: #6b3f2a;
+  --accent: #c98a4b;
+  --accent-soft: #e8c9a0;
+  --text: #2e2018;
+  --muted: #7a6a5d;
+  --border: #e6d9cc;
+  --radius: 16px;
+  --shadow: 0 6px 24px rgba(107,63,42,0.08);
+  --head: Georgia, 'Times New Roman', serif;
+  --body: 'Segoe UI', Roboto, Arial, sans-serif;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+  font-family: var(--body);
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+  background-image: radial-gradient(rgba(201,138,75,0.05) 1px, transparent 1px);
+  background-size: 18px 18px;
+}
+a { color: var(--primary); text-decoration: none; transition: color .2s; }
+a:hover { color: var(--accent); }
+.container { width: min(1140px, 92%); margin: 0 auto; }
+
+/* Шапка */
+.header {
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+  position: sticky; top: 0; z-index: 100;
+  box-shadow: 0 2px 12px rgba(107,63,42,0.06);
+}
+.header-inner {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 16px 0; gap: 24px;
+}
+.logo {
+  display: flex; align-items: center; gap: 10px;
+  font-family: var(--head); font-size: 1.5rem;
+  font-weight: bold; color: var(--primary);
+}
+.logo-mark {
+  width: 40px; height: 40px; border-radius: 50%;
+  background: linear-gradient(135deg, var(--primary), var(--accent));
+  display: grid; place-items: center; color: #fff; font-size: 1.1rem;
+}
+.nav { display: flex; gap: 6px; flex-wrap: wrap; }
+.nav a { padding: 10px 16px; border-radius: 30px; font-weight: 500; color: var(--muted); }
+.nav a:hover, .nav a.active { background: var(--accent-soft); color: var(--primary); }
+.burger { display: none; background: none; border: 2px solid var(--border); border-radius: 10px; padding: 8px 12px; font-size: 1.2rem; cursor: pointer; color: var(--primary); }
+
+/* Главный баннер */
+.hero {
+  padding: 80px 0;
+  background: linear-gradient(120deg, rgba(107,63,42,0.92), rgba(141,90,63,0.85));
+  color: #fff; position: relative; overflow: hidden;
+}
+.hero::after { content: "☕"; position: absolute; right: 4%; bottom: -40px; font-size: 280px; opacity: 0.1; }
+.hero h1 { font-family: var(--head); font-size: clamp(2rem, 5vw, 3.4rem); line-height: 1.15; margin-bottom: 20px; max-width: 760px; }
+.hero p { font-size: 1.15rem; max-width: 640px; color: #f2e6da; margin-bottom: 32px; }
+
+/* Кнопки */
+.btn { display: inline-block; padding: 14px 30px; border-radius: 30px; font-weight: 600; transition: transform .2s; cursor: pointer; border: none; font-size: 1rem; }
+.btn-primary { background: var(--accent); color: #fff; box-shadow: 0 8px 20px rgba(201,138,75,0.4); }
+.btn-primary:hover { transform: translateY(-2px); color: #fff; }
+
+/* Секции */
+.section { padding: 72px 0; }
+.section-title { font-family: var(--head); font-size: clamp(1.6rem, 3vw, 2.4rem); color: var(--primary); margin-bottom: 12px; }
+.section-sub { color: var(--muted); margin-bottom: 40px; max-width: 700px; }
+
+/* Сетки и карточки */
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 24px; }
+.card, .category-card, .recipe-card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); box-shadow: var(--shadow); overflow: hidden; color: var(--text); display: block; transition: transform .25s, box-shadow .25s; }
+.card:hover, .category-card:hover, .recipe-card:hover { transform: translateY(-5px); box-shadow: 0 14px 34px rgba(107,63,42,0.14); color: var(--text); }
+.card { padding: 28px; }
+.card-icon { width: 52px; height: 52px; border-radius: 14px; background: var(--accent-soft); display: grid; place-items: center; font-size: 1.5rem; margin-bottom: 16px; }
+.card h3 { font-family: var(--head); color: var(--primary); margin-bottom: 8px; font-size: 1.25rem; }
+.card p { color: var(--muted); font-size: .97rem; }
+
+/* Красивые фоны для карточек категорий и рецептов */
+.category-img, .recipe-img { height: 160px; display: grid; place-items: center; font-size: 3.5rem; }
+.bg-coffee { background: linear-gradient(135deg, #e8c9a0, #c98a4b); }
+.bg-tea { background: linear-gradient(135deg, #d4e8c9, #7fb06b); }
+.bg-cocktails { background: linear-gradient(135deg, #ffd6e0, #ff7b9c); }
+.bg-lemonades { background: linear-gradient(135deg, #fff3b0, #ffd54f); }
+.bg-cocoa { background: linear-gradient(135deg, #d7ccc8, #8d6e63); }
+.bg-signature { background: linear-gradient(135deg, #e1bee7, #ab47bc); }
+
+.category-body, .recipe-body { padding: 22px; }
+.category-body h3, .recipe-body h3 { font-family: var(--head); color: var(--primary); margin-bottom: 6px; }
+.category-body p, .recipe-body p { color: var(--muted); font-size: .92rem; }
+.recipe-tag { display: inline-block; font-size: .75rem; text-transform: uppercase; letter-spacing: .06em; background: var(--accent-soft); color: var(--primary); padding: 4px 12px; border-radius: 20px; margin-bottom: 12px; }
+.recipe-meta { display: flex; justify-content: space-between; font-size: .85rem; color: var(--muted); border-top: 1px dashed var(--border); padding-top: 12px; margin-top: 12px; }
+
+/* Фильтры */
+.filters { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 32px; }
+.filter-btn { padding: 10px 20px; border-radius: 30px; border: 1px solid var(--border); background: var(--surface); color: var(--muted); cursor: pointer; font-size: .95rem; transition: all .2s; }
+.filter-btn:hover, .filter-btn.active { border-color: var(--accent); color: #fff; background: var(--primary); }
+
+/* Страница рецепта */
+.recipe-hero { padding: 56px 0 40px; background: linear-gradient(120deg, rgba(107,63,42,0.94), rgba(141,90,63,0.88)); color: #fff; }
+.breadcrumbs { font-size: .9rem; color: rgba(255,255,255,0.7); margin-bottom: 12px; }
+.breadcrumbs a { color: var(--accent-soft); }
+.recipe-hero h1 { font-family: var(--head); font-size: clamp(1.8rem, 4vw, 2.8rem); margin-bottom: 12px; }
+.recipe-hero .lead { color: #f2e6da; max-width: 640px; font-size: 1.05rem; }
+
+.recipe-layout { display: grid; grid-template-columns: 1.6fr 1fr; gap: 32px; align-items: start; margin-top: -30px; position: relative; }
+.recipe-main .card, .recipe-side .card { margin-bottom: 24px; }
+.recipe-side { position: sticky; top: 90px; }
+
+.ingredients { list-style: none; }
+.ingredients li { display: flex; justify-content: space-between; gap: 12px; padding: 10px 0; border-bottom: 1px dashed var(--border); }
+.ingredients li:last-child { border-bottom: none; }
+.ingredients .amount { color: var(--accent); font-weight: 600; }
+
+.steps { list-style: none; counter-reset: step; }
+.steps li { position: relative; padding-left: 48px; margin-bottom: 18px; counter-increment: step; }
+.steps li::before { content: counter(step); position: absolute; left: 0; top: 0; width: 32px; height: 32px; border-radius: 50%; background: var(--accent-soft); color: var(--primary); display: grid; place-items: center; font-weight: 700; }
+
+.story-box { background: linear-gradient(135deg, #fffaf3, #fdf1e2); border: 1px solid var(--accent-soft); border-left: 5px solid var(--accent); border-radius: var(--radius); padding: 28px; }
+.story-box h2 { font-family: var(--head); color: var(--primary); margin-bottom: 12px; font-size: 1.4rem; }
+.story-box p { color: var(--muted); margin-bottom: 12px; }
+.story-box .story-tag { display: inline-block; font-size: .78rem; text-transform: uppercase; letter-spacing: .06em; color: var(--accent); font-weight: 700; margin-bottom: 8px; }
+
+/* Советы и Похожие рецепты на странице рецепта */
+.chef-tip { display: flex; gap: 16px; background: #fffaf3; border-left: 4px solid var(--accent); padding: 16px; border-radius: 8px; margin-top: 20px; }
+.chef-tip-icon { font-size: 1.8rem; line-height: 1; }
+.chef-tip p { margin: 0; font-size: 0.95rem; color: var(--muted); }
+.similar-recipes { display: flex; flex-direction: column; gap: 12px; margin-top: 12px; }
+.similar-recipes a { display: flex; align-items: center; gap: 12px; padding: 10px; background: #fdf9f4; border-radius: 8px; transition: background .2s; }
+.similar-recipes a:hover { background: var(--accent-soft); }
+.similar-recipes img { width: 40px; height: 40px; border-radius: 50%; object-fit: cover; }
+.similar-recipes span { font-weight: 500; font-size: 0.95rem; }
+
+/* Таблицы */
+.table-wrap { overflow-x: auto; border-radius: var(--radius); box-shadow: var(--shadow); }
+table { width: 100%; border-collapse: collapse; background: var(--surface); min-width: 560px; }
+th, td { padding: 14px 18px; text-align: left; border-bottom: 1px solid var(--border); font-size: .95rem; }
+th { background: var(--primary); color: #fff; font-weight: 600; }
+tr:nth-child(even) td { background: #fdf9f4; }
+
+/* Подвал */
+.footer { background: var(--primary); color: #f2e6da; padding: 40px 0 24px; margin-top: 40px; }
+.footer-inner { display: flex; justify-content: space-between; gap: 24px; flex-wrap: wrap; margin-bottom: 24px; }
+.footer h4 { font-family: var(--head); margin-bottom: 10px; color: #fff; }
+.footer a { color: var(--accent-soft); }
+.footer a:hover { color: #fff; }
+.footer-bottom { border-top: 1px solid rgba(255,255,255,0.15); padding-top: 16px; font-size: .85rem; text-align: center; color: rgba(242,230,218,0.7); }
+
+/* Адаптив */
+@media (max-width: 860px) { .recipe-layout { grid-template-columns: 1fr; } .recipe-side { position: static; } }
+@media (max-width: 720px) {
+  .burger { display: block; }
+  .nav { display: none; position: absolute; top: 100%; left: 0; right: 0; background: var(--surface); flex-direction: column; padding: 12px; border-bottom: 1px solid var(--border); box-shadow: 0 12px 24px rgba(107,63,42,0.12); }
+  .nav.open { display: flex; }
+  .nav a { border-radius: 10px; }
+  .hero { padding: 48px 0; }
+  .section { padding: 48px 0; }
+}
